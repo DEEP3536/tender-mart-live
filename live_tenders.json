@@ -1,0 +1,45 @@
+{
+  "source": "GeM-only initial live seed",
+  "updated_at": "2026-12-28 09:37 UTC",
+  "count": 2,
+  "active_count": 2,
+  "new_in_last_sync": 2,
+  "tenders": [
+    {
+      "id": "GEM_8432599",
+      "portal": "IOCL (via GeM)",
+      "ref": "GEM/2026/B/8432599",
+      "title": "Providing Haulage & Housekeeping Services — Sangrur DO",
+      "location": "Sangrur, Punjab",
+      "category": "Housekeeping",
+      "value": "Check GeM Bid",
+      "emd": "Exempt (MSME)",
+      "closing": "2027-01-31",
+      "msme": true,
+      "status": "active",
+      "fetched_at": "2026-12-28T09:37:00+00:00",
+      "last_seen_at": "2026-12-28T09:37:00+00:00",
+      "is_new": true,
+      "is_last_active": true,
+      "url": "https://bidplus.gem.gov.in/all-bids"
+    },
+    {
+      "id": "GEM_8044134",
+      "portal": "IOCL (via GeM)",
+      "ref": "GEM/2026/B/8044134",
+      "title": "Haulage & Housekeeping Services — Amritsar DO",
+      "location": "Amritsar, Punjab",
+      "category": "Haulage",
+      "value": "Active Contract",
+      "emd": "Exempt (MSME)",
+      "closing": "2028-11-30",
+      "msme": true,
+      "status": "last_active",
+      "fetched_at": "2026-12-27T10:00:00+00:00",
+      "last_seen_at": "2026-12-28T09:37:00+00:00",
+      "is_new": false,
+      "is_last_active": false,
+      "url": "https://bidplus.gem.gov.in/all-bids"
+    }
+  ]
+}
